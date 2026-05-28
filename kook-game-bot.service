@@ -1,0 +1,15 @@
+[Unit]
+Description=KOOK Game Bot
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/kook-game-bot
+ExecStart=/usr/local/bin/uv run kook-game-bot
+Restart=always
+RestartSec=5
+User=kookbot
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

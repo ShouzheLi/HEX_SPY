@@ -1,0 +1,2 @@
+"""KOOK spy game bot."""
+
